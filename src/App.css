@@ -1,0 +1,11 @@
+.d1{
+    width: 150px;
+    text-align: center;
+    display: inline-block;
+    box-shadow: 1px 1px 10px red;
+    margin: 1010px;
+
+}
+img{
+    width: 90%;
+}
